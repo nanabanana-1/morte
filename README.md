@@ -55,12 +55,10 @@ The project is split into two parts (because good developers don't mix up the me
 ```bash
 python interface.py
 
----
-## ★ Author: Ana Vitoria
 
----
-## portuguese version:
----
+👩‍💻 Author
+
+Ana Vitória — built as a fun side project to practice Python, GUI development (Tkinter), and algorithm design.
 
 <h1 align="center">morte</h1>
 <div align="center">
