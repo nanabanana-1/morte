@@ -55,10 +55,11 @@ The project is split into two parts (because good developers don't mix up the me
 ```bash
 python interface.py
 
-★ Author: Ana Vitoria
+---
+## ★ Author: Ana Vitoria
 
 ---
-portuguese version
+## portuguese version:
 ---
 
 <h1 align="center">morte</h1>
