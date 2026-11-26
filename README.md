@@ -54,11 +54,15 @@ The project is split into two parts (because good developers don't mix up the me
 3. Open your terminal and run:
 ```bash
 python interface.py
-
+```
 
 👩‍💻 Author
 
 Ana Vitória — built as a fun side project to practice Python, GUI development (Tkinter), and algorithm design.
+
+---
+portuguese version:
+---
 
 <h1 align="center">morte</h1>
 <div align="center">
